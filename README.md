@@ -9,6 +9,16 @@ The PDFs in this repository are the original notices in Chinese. The table below
 | 202620354152X | A voice-navigation blind cane based on visual perception | 一种基于视觉感知的语音导航导盲杖 | Utility model application | Zehui Wu (吴泽荟) | 2026-03-20 | Application accepted, not granted | `CN202620354152X_utility_model_blind_cane_acceptance_notice.pdf` |
 | 2026209488841 | Pipa teaching device using a head-mounted display and interaction sensor patches | 一种基于头戴设备和交互传感贴片的琵琶教学设备 | Utility model application | Zehui Wu (吴泽荟) | 2026-06-25 | Application accepted, not granted | `CN2026209488841_utility_model_pipa_teaching_device_acceptance_notice.pdf` |
 
+## Application summaries
+
+### 202620354152X — A voice-navigation blind cane based on visual perception
+
+This utility model describes a cane that combines a forward-facing camera, an onboard detection and recognition unit, and a voice interaction module to identify obstacles and announce spoken guidance to visually impaired users. A motorized telescopic mechanism inside the shaft adjusts the overall length, with inertial sensing for pose and motion assistance, voice or button control for height adjustment and emergency alerts, and wireless data exchange with an external device. Integrating visual perception, spoken feedback, and mechanical adjustment in one handheld instrument gives users richer environmental information than contact-based or single-distance-sensor canes.
+
+### 2026209488841 — Pipa teaching device using a head-mounted display and interaction sensor patches
+
+This utility model describes a wireless Pipa practice system made of a main control unit, a standalone head-mounted display, and a set of independent flexible sensor patches placed on the fingers, wrists, and arms. The patches capture playing posture across multiple body sites and provide vibration feedback scaled to the size of a deviation, while the headset presents stereoscopic performance scenes, standard demonstration footage, and evaluation overlays, and captures practice audio through an integrated microphone. Combining posture sensing, audio capture, and visual guidance in lightweight detachable hardware allows independent Pipa practice without a teacher or a fixed studio.
+
 ## What the documents are
 
 Each PDF is a one-page *Patent Application Acceptance Notice* (专利申请受理通知书) issued by CNIPA on the filing date. It records the application number, the filing date, the applicant, the inventor, the title of the invention, and the documents received. It is not a grant: neither application has been examined to grant, and no patent right exists yet.
